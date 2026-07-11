@@ -9,7 +9,7 @@ public class EmployeeManagementWithFile {
 	private static final String FILE_PATH = "C:\\Users\\sjaysawa\\Desktop\\Filestream\\sample.txt";
 	private static final String JDBC_URL = "jdbc:mysql://localhost:3306/jdbcfiledb";
 	private static final String USERNAME = "root";
-	private static final String PASSWORD = "Satyam@#567";
+	private static final String PASSWORD = "shivam@#567";
 
 	public static void main(String[] args) {
 		Scanner scanner = new Scanner(System.in);

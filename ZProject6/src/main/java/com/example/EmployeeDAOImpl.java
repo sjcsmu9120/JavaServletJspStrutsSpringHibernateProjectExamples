@@ -11,7 +11,7 @@ import java.util.List;
 public class EmployeeDAOImpl implements EmployeeDAOInterface {
     private String jdbcURL = "jdbc:mysql://localhost:3306/empos";
     private String jdbcUsername = "root";
-    private String jdbcPassword = "Satyam@#567";
+    private String jdbcPassword = "shivam@#567";
 
     private static final String INSERT_EMPLOYEE_SQL = "INSERT INTO employees (name, email, country) VALUES (?, ?, ?)";
     private static final String SELECT_EMPLOYEE_BY_ID_SQL = "SELECT id, name, email, country FROM employees WHERE id = ?";

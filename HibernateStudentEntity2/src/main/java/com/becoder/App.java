@@ -11,7 +11,7 @@ import org.hibernate.cfg.Configuration;
  */
 public class App {
 	public static void main(String[] args) {
-		System.out.println("Hello ! Satyam Welcome in Hibernates");
+		System.out.println("Hello ! shivam Welcome in Hibernates");
 
 		//--------------- XML BASED Configurations --------------------------
 		

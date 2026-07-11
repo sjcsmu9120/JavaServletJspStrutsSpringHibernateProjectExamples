@@ -25,7 +25,7 @@ public class AddUserServlet extends HttpServlet {
         // Database connection details
         String jdbcUrl = "jdbc:mysql://localhost:3306/mydatabase";
         String dbUser = "root";
-        String dbPassword = "Satyam@#567";
+        String dbPassword = "shivam@#567";
 
         try {
             // Load the MySQL JDBC driver

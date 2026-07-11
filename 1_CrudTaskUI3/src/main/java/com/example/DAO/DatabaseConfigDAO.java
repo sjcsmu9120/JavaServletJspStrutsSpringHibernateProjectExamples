@@ -7,7 +7,7 @@ import java.sql.SQLException;
 public class DatabaseConfigDAO {
     private static final String jdbcURL = "jdbc:mysql://localhost:3306/empos";
     private static final String jdbcUsername = "root";
-    private static final String jdbcPassword = "Satyam@#567";
+    private static final String jdbcPassword = "shivam@#567";
 
     public static Connection getConnection() throws SQLException {
         Connection connection = null;

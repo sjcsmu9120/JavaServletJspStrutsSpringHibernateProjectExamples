@@ -7,7 +7,7 @@ public class DBConnection {
 
     private static final String JDBC_URL = "jdbc:mysql://localhost:3306/Nov22DB";
     private static final String DB_USER = "root";
-    private static final String DB_PASSWORD = "Satyam@#567";
+    private static final String DB_PASSWORD = "shivam@#567";
 
     // Load the MySQL JDBC driver during class initialization
     static {

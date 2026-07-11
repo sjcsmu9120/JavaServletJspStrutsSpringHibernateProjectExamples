@@ -8,7 +8,7 @@ public class DBConnectionManager {
 
     private static final String DB_URL = "jdbc:mysql://localhost:3306/struts13db";
     private static final String USER = "root";
-    private static final String PASSWORD = "Satyam@#567";
+    private static final String PASSWORD = "shivam@#567";
 
     public static Connection getConnection() throws SQLException {
         try {

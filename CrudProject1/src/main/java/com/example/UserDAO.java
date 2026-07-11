@@ -11,7 +11,7 @@ import java.util.List;
 public class UserDAO implements UserDAOInterface {
     private String jdbcURL = "jdbc:mysql://localhost:3306/demos?useSSL=false";
     private String jdbcUsername = "root";
-    private String jdbcPassword = "Satyam@#567";
+    private String jdbcPassword = "shivam@#567";
 
     private static final String INSERT_USERS_SQL = "INSERT INTO users" + "  (name, email, country) VALUES "
             + " (?, ?, ?);";

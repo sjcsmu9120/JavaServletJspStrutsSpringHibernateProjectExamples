@@ -8,7 +8,7 @@
 	    driver="com.mysql.cj.jdbc.Driver"
 	    url="jdbc:mysql://localhost:3306/mydatabase"
 	    user="root"
-	    password="Satyam@#567"
+	    password="shivam@#567"
 	/>
 
 <html>

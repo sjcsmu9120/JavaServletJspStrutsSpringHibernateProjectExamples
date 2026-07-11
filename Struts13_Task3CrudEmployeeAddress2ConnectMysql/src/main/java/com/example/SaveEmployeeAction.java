@@ -32,7 +32,7 @@ public class SaveEmployeeAction extends Action {
 
             String jdbcUrl = "jdbc:mysql://localhost:3306/Nov22DB";
             String dbUser = "root";
-            String dbPassword = "Satyam@#567";
+            String dbPassword = "shivam@#567";
 
             try (Connection connection = DriverManager.getConnection(jdbcUrl, dbUser, dbPassword)) {
                 String sql = "INSERT INTO employee (first_name, last_name, email, city, district) VALUES (?, ?, ?, ?, ?)";
@@ -74,7 +74,7 @@ public class SaveEmployeeAction extends Action {
 
             String jdbcUrl = "jdbc:mysql://localhost:3306/Nov22DB";
             String dbUser = "root";
-            String dbPassword = "Satyam@#567";
+            String dbPassword = "shivam@#567";
 
             try (Connection connection = DriverManager.getConnection(jdbcUrl, dbUser, dbPassword)) {
                 String sql = "SELECT * FROM employee";

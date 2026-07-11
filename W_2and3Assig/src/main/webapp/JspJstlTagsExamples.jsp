@@ -106,7 +106,7 @@
 
 	<!--JSTL MySql Connection -->
 	<h1>JSTL SQL Example</h1>
-	<sql:setDataSource var="dataSource" driver="com.mysql.cj.jdbc.Driver" url="jdbc:mysql://localhost:3306/mydatabase" user="root" password="Satyam@#567" />
+	<sql:setDataSource var="dataSource" driver="com.mysql.cj.jdbc.Driver" url="jdbc:mysql://localhost:3306/mydatabase" user="root" password="shivam@#567" />
 
 	
 		<sql:query var="userList" dataSource="${dataSource}">  

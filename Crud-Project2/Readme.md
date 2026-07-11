@@ -15,4 +15,4 @@ VALUES ('Becoder2O', 'India2O', 'Uks2O University', 'sj2O@gmail.com');
 select * from Student;
 truncate table Student;
 
-![image](https://github.com/satyamjaysawal/JavaServletJspProjectExamples/assets/108862706/c3e8de57-dec6-4b87-89c2-deffb8b57565)
+![image](https://github.com/shivamjaiswal/JavaServletJspProjectExamples/assets/108862706/c3e8de57-dec6-4b87-89c2-deffb8b57565)
